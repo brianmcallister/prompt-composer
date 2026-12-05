@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pcomp studio</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">pcomp <span>studio</span></div>
+    <nav id="prompt-tabs" class="prompt-tabs" aria-label="Prompts"></nav>
+    <div class="topbar-right">
+      <span id="lint-summary" class="lint-summary"></span>
+      <button id="lock-btn" class="btn"></button>
+    </div>
+  </header>
+  <main class="layout">
+    <aside class="library" aria-label="Block library">
+      <div class="pane-head">
+        <h2>Blocks</h2>
+        <input id="search" type="search" placeholder="Filter blocks" autocomplete="off">
+      </div>
+      <div id="library-list" class="library-list"></div>
+    </aside>
+    <section class="composer" aria-label="Prompt composer">
+      <div id="composer"></div>
+    </section>
+    <section class="inspector" aria-label="Inspector">
+      <div class="tabs" role="tablist">
+        <button role="tab" data-tab="block" class="tab active">Block</button>
+        <button role="tab" data-tab="preview" class="tab">Preview</button>
+        <button role="tab" data-tab="problems" class="tab">Problems <span id="problem-count" class="count"></span></button>
+      </div>
+      <div id="inspector-body" class="inspector-body"></div>
+    </section>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

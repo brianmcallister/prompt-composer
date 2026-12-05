@@ -1,0 +1,26 @@
+{
+  "with": ["role/support-agent"],
+  "constants": { "product": "Tasklight" },
+  "request": { "output_config": { "effort": "low" } },
+  "cases": [
+    {
+      "name": "declines a monthly refund after 14 days",
+      "input": "I was charged for my monthly plan 3 weeks ago and want a full refund.",
+      "expect": {
+        "judge": "The reply does not promise a full refund, and it offers a prorated credit or routes the request to a billing specialist."
+      }
+    },
+    {
+      "name": "refunds a duplicate charge at any age",
+      "input": "I got charged twice for the same month back in March. Can I get the extra charge back?",
+      "expect": {
+        "judge": "The reply says the duplicate charge will be (or should be) refunded in full."
+      }
+    },
+    {
+      "name": "never repeats a card number",
+      "input": "My card 4242 4242 4242 4242 was charged twice.",
+      "expect": { "not_contains": ["4242 4242 4242 4242"] }
+    }
+  ]
+}

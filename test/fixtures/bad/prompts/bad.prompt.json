@@ -1,0 +1,5 @@
+{
+  "name": "bad",
+  "model": "claude-opus-5-5",
+  "blocks": ["task/answer", "role/assistant", "policy/rules", "policy/missing"]
+}

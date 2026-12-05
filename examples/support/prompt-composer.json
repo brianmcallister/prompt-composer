@@ -1,0 +1,5 @@
+{
+  "blocksDir": "blocks",
+  "promptsDir": "prompts",
+  "lockfile": "prompt-composer.lock.json"
+}

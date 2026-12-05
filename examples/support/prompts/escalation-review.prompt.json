@@ -1,0 +1,14 @@
+{
+  "name": "escalation-review",
+  "model": "claude-opus-5-5",
+  "blocks": [
+    "role/support-agent",
+    "policy/refunds",
+    "policy/escalation",
+    "format/ticket-json",
+    "facts/plans",
+    "task/escalation-review"
+  ],
+  "constants": { "product": "Tasklight" },
+  "request": { "max_tokens": 4000, "output_config": { "effort": "low" } }
+}
